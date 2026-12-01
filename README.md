@@ -1,8 +1,8 @@
 ï»¿# ê°Å¸Å½Â¬ video-explicativo
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -24,7 +24,7 @@ O nêÂº de cenas êÂ© **dinêÂ¢mico** (sai do roteiro, range 4ê¢â
 ## Estrutura
 
 ```
-skills/video-explicativo/
+skills/arckhe-video-explicativo/
   SKILL.md                        # a skill: fluxo, plano de cenas, regras de ouro
   CHANGELOG.md                    # histêÂ³rico de versêÂµes (v1.yy.xxx)
   scripts/
@@ -70,7 +70,7 @@ imagem local (flux2-klein) pedem. Substitutos diretos:
 - **Imagens:** **Agnes AI** via `~/projetos/imagens-agnes/gerar.py` (US$ 0, prompt em inglêÂªs,
   `size` em pixels, mêÂ¡x. 2 refs) ê¢â¬â ou o **fallback SVG**, que dispensa rede e custo.
 
-Receitas completas e regras medidas: [`references/sem-gpu.md`](skills/video-explicativo/references/sem-gpu.md).
+Receitas completas e regras medidas: [`references/sem-gpu.md`](skills/arckhe-video-explicativo/references/sem-gpu.md).
 
 ## SaêÂ­da
 
@@ -83,6 +83,6 @@ ConteêÂºdo do [ARCKHÉ AI](https://ARCKHÉ AI) êÂ· [PRO](https://ARCKH
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
