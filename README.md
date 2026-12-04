@@ -66,7 +66,7 @@ imagem local (flux2-klein) pedem. Substitutos diretos:
 - **Imagens:** **Agnes AI** via `~/projetos/imagens-agnes/gerar.py` (US$ 0, prompt em inglês,
   `size` em pixels, máx. 2 refs) — ou o **fallback SVG**, que dispensa rede e custo.
 
-Receitas completas e regras medidas: [`references/sem-gpu.md`](skills/arckhe-video-explicativo/references/sem-gpu.md).
+Receitas completas e regras medidas: [`references/sem-gpu.md`](https://linnoff88-dev.github.io/arckhe-video-explicativo/).
 
 ## Saída
 
