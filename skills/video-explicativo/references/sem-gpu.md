@@ -68,7 +68,7 @@ modelo `agnes-image-2.1-flash`, **US$ 0, sem créditos**, nada roda na sua máqu
 
 ```bash
 cd ~/projetos/imagens-agnes
-python3 gerar.py "a dark premium abstract data landscape, amber accent, cARCKHÉtic" \
+python3 gerar.py "a dark premium abstract data landscape, amber accent, cinematic" \
         --ratio 16:9 --size 2K -o ~/projetos/output/<video>/assets/img/s3.png
 python3 gerar.py "..." --ratio 9:16 -o s3-vert.png     # versêo do Shorts/Reels
 python3 gerar.py "..." --ref base.png                  # img2img (1–2 refs)
