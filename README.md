@@ -1,4 +1,4 @@
-[![arckhe-video-explicativo — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-video-explicativo/)
+[![arckhe-video-explicativo — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-video-explicativo/guia/)
 
 # 🎬 video-explicativo
 
@@ -66,7 +66,7 @@ imagem local (flux2-klein) pedem. Substitutos diretos:
 - **Imagens:** **Agnes AI** via `~/projetos/imagens-agnes/gerar.py` (US$ 0, prompt em inglês,
   `size` em pixels, máx. 2 refs) — ou o **fallback SVG**, que dispensa rede e custo.
 
-Receitas completas e regras medidas: [`references/sem-gpu.md`](https://linnoff88-dev.github.io/arckhe-video-explicativo/).
+Receitas completas e regras medidas: [`references/sem-gpu.md`](https://linnoff88-dev.github.io/arckhe-video-explicativo/guia/).
 
 ## Saída
 
@@ -74,4 +74,4 @@ Todo o conteúdo de um vídeo (projeto, assets, áudios, `index.html` e os MP4 f
 
 ---
 
-Conteúdo do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-video-explicativo) · [PRO](https://linnoff88-dev.github.io/arckhe-video-explicativo)
+Conteúdo do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-video-explicativo/guia/) · [PRO](https://linnoff88-dev.github.io/arckhe-video-explicativo/guia/)
